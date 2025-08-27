@@ -23,7 +23,7 @@ class _InvestmentsScreenState extends State<InvestmentsScreen> {
     return Scaffold(
       backgroundColor: const Color(0xFF0F2027),
       appBar: AppBar(
-        title: const Text("Investments"),
+        title: const Text("Investments", style: TextStyle(color: Colors.white)),
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),

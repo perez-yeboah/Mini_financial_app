@@ -36,7 +36,10 @@ class TransactionsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFF0F2027),
       appBar: AppBar(
-        title: const Text("Transactions"),
+        title: const Text(
+          "Transactions",
+          style: TextStyle(color: Colors.white),
+        ),
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),
